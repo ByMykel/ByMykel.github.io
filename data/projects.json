@@ -72,10 +72,10 @@
         },
         {
           "name": "valve-keyvalues-parser",
-          "description": "Parse and write Valve KeyValues (VDF) files. Comes with an online converter too.",
+          "description": "Convert Valve KeyValues (VDF) to JSON and back, and see how each JavaScript parser handles the same file side by side.",
           "demo": "https://bymykel.com/valve-keyvalues-parser/",
           "source": "https://github.com/ByMykel/valve-keyvalues-parser",
-          "image": null
+          "image": "img/valve-keyvalues-parser.png"
         }
       ]
     }
