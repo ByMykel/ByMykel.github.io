@@ -65,10 +65,10 @@
       "projects": [
         {
           "name": "spanish-cities",
-          "description": "Spanish cities, provinces and autonomous communities in an npm package.",
+          "description": "Every Spanish autonomous community, province and municipality in an npm package, plus a site to browse their flags and coats of arms.",
           "demo": "https://bymykel.com/spanish-cities/",
           "source": "https://github.com/ByMykel/spanish-cities",
-          "image": null
+          "image": "img/spanish-cities.png"
         },
         {
           "name": "valve-keyvalues-parser",
