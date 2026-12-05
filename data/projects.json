@@ -8,14 +8,14 @@
       "projects": [
         {
           "name": "CSGO-API",
-          "description": "Unofficial JSON API for Counter-Strike 2 in multiples languages. List of skins, cases, stickers, collections, collectibles, agents, graffiti, keys, patches and music kits.",
+          "description": "An unofficial JSON API for Counter-Strike 2. Skins, cases, stickers, agents, music kits and pretty much every other item, in multiple languages.",
           "demo": "https://bymykel.com/CSGO-API/",
           "source": "https://github.com/ByMykel/CSGO-API",
           "image": null
         },
         {
           "name": "cratesmove",
-          "description": "Deposit, retrieve, and organize your CS2 inventory items across storage units — without the clunky in-game interface.",
+          "description": "Move items in and out of your CS2 storage units and keep them organized, without fighting the in-game menu.",
           "demo": "https://bymykel.com/cratesmove/",
           "source": "https://github.com/ByMykel/cratesmove",
           "image": "img/cratesmove.png"
@@ -25,32 +25,32 @@
     {
       "id": "personal",
       "title": "Personal",
-      "description": "Products built to provide solutions for various problems.",
+      "description": "Tools and trackers, mostly for CS2.",
       "projects": [
         {
           "name": "counter-strike-items",
-          "description": "Browse all Counter-Strike 2 skins, knives, gloves, cases, collections, stickers, music kits, and more.",
+          "description": "Look up any CS2 skin, knife, glove, case, sticker, music kit and more.",
           "demo": "https://bymykel.com/counter-strike-items/",
           "source": "https://github.com/ByMykel/counter-strike-items",
           "image": "img/counter-strike-items.png"
         },
         {
           "name": "counter-strike-image-tracker",
-          "description": "Track Counter-Strike 2 images.",
+          "description": "Tracks Counter-Strike 2 item images as the game updates.",
           "demo": null,
           "source": "https://github.com/ByMykel/counter-strike-image-tracker",
           "image": null
         },
         {
           "name": "counter-strike-file-tracker",
-          "description": "Track Counter-Strike 2 game files and parse them to JSON format.",
+          "description": "Tracks Counter-Strike 2 game files and turns them into JSON.",
           "demo": null,
           "source": "https://github.com/ByMykel/counter-strike-file-tracker",
           "image": null
         },
         {
           "name": "counter-strike-price-tracker",
-          "description": "Track Counter-Strike 2 SCM prices.",
+          "description": "Tracks Steam Community Market prices for CS2 items.",
           "demo": null,
           "source": "https://github.com/ByMykel/counter-strike-price-tracker",
           "image": null
@@ -61,18 +61,18 @@
       "id": "experiments",
       "tone": "dark",
       "title": "Experiments",
-      "description": "Small or weird projects to explore ideas and learn new technologies.",
+      "description": "Small side projects, usually to try out something new.",
       "projects": [
         {
           "name": "spanish-cities",
-          "description": "NPM package with data about Spanish cities, provinces, and autonomous communities.",
+          "description": "Spanish cities, provinces and autonomous communities in an npm package.",
           "demo": "https://bymykel.com/spanish-cities/",
           "source": "https://github.com/ByMykel/spanish-cities",
           "image": null
         },
         {
           "name": "valve-keyvalues-parser",
-          "description": "Parse and stringify Valve KeyValues/VDF format with online converter.",
+          "description": "Parse and write Valve KeyValues (VDF) files. Comes with an online converter too.",
           "demo": "https://bymykel.com/valve-keyvalues-parser/",
           "source": "https://github.com/ByMykel/valve-keyvalues-parser",
           "image": null

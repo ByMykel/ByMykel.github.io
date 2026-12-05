@@ -74,7 +74,7 @@ const html = `<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Web developer building fun tools that solve problems, mostly for Counter-Strike 2. Projects include CSGO-API, cratesmove and counter-strike-items.">
+    <meta name="description" content="Web developer making Counter-Strike 2 tools like CSGO-API, cratesmove and counter-strike-items.">
     <title>ByMykel</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,7 +97,7 @@ const html = `<!DOCTYPE html>
     <main>
         <section class="hero frame">
             <h1 class="hero-title">Building things for the web</h1>
-            <p class="hero-bio">Web developer who loves building things that are fun and solve problems — especially for Counter-Strike&nbsp;2.</p>
+            <p class="hero-bio">I'm a web developer and I mostly make tools for Counter-Strike&nbsp;2. Some are useful, some are just for fun.</p>
             <div class="hero-actions">
                 <a href="mailto:hi@bymykel.com" class="button">hi@bymykel.com</a>
                 <a href="https://github.com/ByMykel" class="button button-ghost" target="_blank" rel="noopener">GitHub ${arrow}</a>
