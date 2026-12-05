@@ -11,7 +11,7 @@
           "description": "An unofficial JSON API for Counter-Strike 2. Skins, cases, stickers, agents, music kits and pretty much every other item, in multiple languages.",
           "demo": "https://bymykel.com/CSGO-API/",
           "source": "https://github.com/ByMykel/CSGO-API",
-          "image": null
+          "image": "img/csgo-api.png"
         },
         {
           "name": "cratesmove",
