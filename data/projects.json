@@ -19,6 +19,13 @@
           "demo": "https://bymykel.com/cratesmove/",
           "source": "https://github.com/ByMykel/cratesmove",
           "image": "img/cratesmove.png"
+        },
+        {
+          "name": "counter-strike-items",
+          "description": "Look up any CS2 skin, knife, glove, case, sticker, music kit and more.",
+          "demo": "https://bymykel.com/counter-strike-items/",
+          "source": "https://github.com/ByMykel/counter-strike-items",
+          "image": "img/counter-strike-items.png"
         }
       ]
     },
@@ -27,13 +34,6 @@
       "title": "Personal",
       "description": "Tools and trackers, mostly for CS2.",
       "projects": [
-        {
-          "name": "counter-strike-items",
-          "description": "Look up any CS2 skin, knife, glove, case, sticker, music kit and more.",
-          "demo": "https://bymykel.com/counter-strike-items/",
-          "source": "https://github.com/ByMykel/counter-strike-items",
-          "image": "img/counter-strike-items.png"
-        },
         {
           "name": "counter-strike-image-tracker",
           "description": "Tracks Counter-Strike 2 item images as the game updates.",
