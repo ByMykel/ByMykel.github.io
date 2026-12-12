@@ -37,14 +37,14 @@
         {
           "name": "counter-strike-image-tracker",
           "description": "Tracks Counter-Strike 2 item images as the game updates.",
-          "demo": null,
+          "demo": "https://bymykel.com/counter-strike-image-tracker/",
           "source": "https://github.com/ByMykel/counter-strike-image-tracker",
           "image": null
         },
         {
           "name": "counter-strike-file-tracker",
           "description": "Tracks Counter-Strike 2 game files and turns them into JSON.",
-          "demo": null,
+          "demo": "https://bymykel.com/counter-strike-file-tracker/",
           "source": "https://github.com/ByMykel/counter-strike-file-tracker",
           "image": null
         },
