@@ -30,8 +30,8 @@
       ]
     },
     {
-      "id": "personal",
-      "title": "Personal",
+      "id": "tools",
+      "title": "Tools",
       "description": "Tools and trackers, mostly for CS2.",
       "projects": [
         {
@@ -49,10 +49,10 @@
           "image": null
         },
         {
-          "name": "counter-strike-price-tracker",
-          "description": "Tracks Steam Community Market prices for CS2 items.",
-          "demo": null,
-          "source": "https://github.com/ByMykel/counter-strike-price-tracker",
+          "name": "cs2-inventory-resolver",
+          "description": "Turns raw CS2 Game Coordinator items into readable names, images and categories.",
+          "demo": "https://bymykel.com/cs2-inventory-resolver/",
+          "source": "https://github.com/ByMykel/cs2-inventory-resolver",
           "image": null
         }
       ]
