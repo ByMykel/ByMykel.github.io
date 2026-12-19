@@ -26,13 +26,20 @@
           "demo": "https://bymykel.com/counter-strike-items/",
           "source": "https://github.com/ByMykel/counter-strike-items",
           "image": "img/counter-strike-items.png"
+        },
+        {
+          "name": "team-fortress-items",
+          "description": "Look up any TF2 weapon, cosmetic, taunt, war paint, crate and more.",
+          "demo": "https://bymykel.com/team-fortress-items/",
+          "source": "https://github.com/ByMykel/team-fortress-items",
+          "image": "img/team-fortress-items.png"
         }
       ]
     },
     {
       "id": "tools",
       "title": "Tools",
-      "description": "Tools and trackers, mostly for CS2.",
+      "description": "Tools and trackers for CS2 and TF2.",
       "projects": [
         {
           "name": "counter-strike-image-tracker",
@@ -53,6 +60,20 @@
           "description": "Turns raw CS2 Game Coordinator items into readable names, images and categories.",
           "demo": "https://bymykel.com/cs2-inventory-resolver/",
           "source": "https://github.com/ByMykel/cs2-inventory-resolver",
+          "image": null
+        },
+        {
+          "name": "team-fortress-file-tracker",
+          "description": "Tracks Team Fortress 2 game files and turns them into JSON.",
+          "demo": "https://bymykel.com/team-fortress-file-tracker/",
+          "source": "https://github.com/ByMykel/team-fortress-file-tracker",
+          "image": null
+        },
+        {
+          "name": "team-fortress-api",
+          "description": "An unofficial JSON API for Team Fortress 2. Weapons, cosmetics, taunts, war paints, crates and pretty much every other item.",
+          "demo": "https://bymykel.com/team-fortress-api/",
+          "source": "https://github.com/ByMykel/team-fortress-api",
           "image": null
         }
       ]
