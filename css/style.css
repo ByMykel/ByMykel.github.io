@@ -15,8 +15,7 @@
     --frame: 1200px;
     --pad: 32px;
 
-    --dash-h: repeating-linear-gradient(to right, var(--line) 0 2px, transparent 2px 4px);
-    --dash-v: repeating-linear-gradient(to bottom, var(--line) 0 2px, transparent 2px 4px);
+    --rule: linear-gradient(color-mix(in srgb, var(--line) 60%, transparent), color-mix(in srgb, var(--line) 60%, transparent));
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -47,7 +46,7 @@ img { max-width: 100%; display: block; }
     margin: 0 auto;
     border-left: 1px solid transparent;
     border-right: 1px solid transparent;
-    border-image: var(--dash-v) 1;
+    border-image: var(--rule) 1;
 }
 
 .label {
@@ -107,7 +106,7 @@ img { max-width: 100%; display: block; }
     z-index: 10;
     background: var(--paper);
     border-bottom: 1px solid transparent;
-    border-image: var(--dash-h) 1;
+    border-image: var(--rule) 1;
     transition: background-color 200ms, color 200ms;
 }
 
@@ -201,7 +200,7 @@ img { max-width: 100%; display: block; }
     display: flex;
     padding: 40px var(--pad);
     border-top: 1px solid transparent;
-    border-image: var(--dash-h) 1;
+    border-image: var(--rule) 1;
     transition: background-color 150ms;
 }
 
@@ -217,7 +216,7 @@ img { max-width: 100%; display: block; }
     right: 0;
     bottom: 0;
     width: 1px;
-    background: var(--dash-v);
+    background: var(--rule);
 }
 
 .card-text {
@@ -446,8 +445,7 @@ img { max-width: 100%; display: block; }
     --ink-faint: rgba(248, 245, 241, 0.42);
     --line: rgba(248, 245, 241, 0.24);
     --green: #8fc19d;
-    --dash-h: repeating-linear-gradient(to right, var(--line) 0 2px, transparent 2px 4px);
-    --dash-v: repeating-linear-gradient(to bottom, var(--line) 0 2px, transparent 2px 4px);
+    --rule: linear-gradient(color-mix(in srgb, var(--line) 60%, transparent), color-mix(in srgb, var(--line) 60%, transparent));
     background: var(--paper);
     color: var(--ink);
 }
@@ -456,7 +454,7 @@ img { max-width: 100%; display: block; }
 
 .block:last-child .cards {
     border-bottom: 1px solid transparent;
-    border-image: var(--dash-h) 1;
+    border-image: var(--rule) 1;
 }
 .block:last-child .frame { padding-bottom: 120px; }
 
