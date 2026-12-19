@@ -1,16 +1,19 @@
 const header = document.querySelector('.header');
-const darkBlocks = [...document.querySelectorAll('.block.tone-dark')];
+const tones = ['tone-dark', 'tone-paper', 'tone-white'];
+const blocks = [...document.querySelectorAll('.block')].filter(block => tones.some(t => block.classList.contains(t)));
 
 let ticking = false;
 
+// The header takes the colour of the section under it
 function updateHeader() {
     ticking = false;
     const line = header.offsetHeight / 2;
-    const overDark = darkBlocks.some(block => {
+    const under = blocks.find(block => {
         const r = block.getBoundingClientRect();
         return r.top <= line && r.bottom > line;
     });
-    header.classList.toggle('tone-dark', overDark);
+    const tone = under && tones.find(t => under.classList.contains(t));
+    tones.forEach(t => header.classList.toggle(t, t === tone));
 }
 
 function onScroll() {
@@ -20,7 +23,7 @@ function onScroll() {
     }
 }
 
-if (header && darkBlocks.length) {
+if (header && blocks.length) {
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     updateHeader();

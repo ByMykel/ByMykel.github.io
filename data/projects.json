@@ -1,102 +1,134 @@
 {
+  "pageTone": "paper",
+  "showCount": false,
   "sections": [
     {
       "id": "featured",
       "tone": "dark",
       "title": "Featured",
-      "description": null,
+      "description": "The projects I spend the most time on.",
+      "layout": "showcase",
       "projects": [
         {
           "name": "CSGO-API",
           "description": "An unofficial JSON API for Counter-Strike 2. Skins, cases, stickers, agents, music kits and pretty much every other item, in multiple languages.",
           "demo": "https://bymykel.com/CSGO-API/",
           "source": "https://github.com/ByMykel/CSGO-API",
-          "image": "img/csgo-api.png"
+          "image": "img/csgo-api.png",
+          "logo": "img/logos/csgo-api.svg",
+          "theme": "api"
         },
         {
           "name": "cratesmove",
           "description": "Move items in and out of your CS2 storage units and keep them organized, without fighting the in-game menu.",
           "demo": "https://bymykel.com/cratesmove/",
           "source": "https://github.com/ByMykel/cratesmove",
-          "image": "img/cratesmove.png"
+          "image": "img/cratesmove.png",
+          "logo": "img/logos/cratesmove.svg",
+          "theme": "cratesmove"
         },
         {
           "name": "counter-strike-items",
           "description": "Look up any CS2 skin, knife, glove, case, sticker, music kit and more.",
           "demo": "https://bymykel.com/counter-strike-items/",
           "source": "https://github.com/ByMykel/counter-strike-items",
-          "image": "img/counter-strike-items.png"
+          "image": "img/counter-strike-items.png",
+          "logo": "img/logos/counter-strike-items.svg",
+          "theme": "counter-strike-items"
         },
         {
           "name": "team-fortress-items",
           "description": "Look up any TF2 weapon, cosmetic, taunt, war paint, crate and more.",
           "demo": "https://bymykel.com/team-fortress-items/",
           "source": "https://github.com/ByMykel/team-fortress-items",
-          "image": "img/team-fortress-items.png"
+          "image": "img/team-fortress-items.png",
+          "logo": "img/logos/team-fortress-items.svg",
+          "theme": "team-fortress-items"
         }
       ]
     },
     {
       "id": "tools",
+      "tone": "white",
       "title": "Tools",
       "description": "Tools and trackers for CS2 and TF2.",
+      "layout": "list",
+      "thumbSize": "small",
+      "fullLastRow": true,
       "projects": [
         {
           "name": "counter-strike-image-tracker",
           "description": "Tracks Counter-Strike 2 item images as the game updates.",
           "demo": "https://bymykel.com/counter-strike-image-tracker/",
           "source": "https://github.com/ByMykel/counter-strike-image-tracker",
-          "image": null
+          "image": null,
+          "logo": "img/logos/counter-strike-image-tracker.svg",
+          "theme": "counter-strike-image-tracker"
         },
         {
           "name": "counter-strike-file-tracker",
           "description": "Tracks Counter-Strike 2 game files and turns them into JSON.",
           "demo": "https://bymykel.com/counter-strike-file-tracker/",
           "source": "https://github.com/ByMykel/counter-strike-file-tracker",
-          "image": null
+          "image": null,
+          "logo": "img/logos/counter-strike-file-tracker.svg",
+          "theme": "counter-strike-file-tracker"
         },
         {
           "name": "cs2-inventory-resolver",
           "description": "Turns raw CS2 Game Coordinator items into readable names, images and categories.",
           "demo": "https://bymykel.com/cs2-inventory-resolver/",
           "source": "https://github.com/ByMykel/cs2-inventory-resolver",
-          "image": null
+          "image": null,
+          "logo": "img/logos/cs2-inventory-resolver.svg",
+          "theme": "cs2-inventory-resolver"
         },
         {
           "name": "team-fortress-file-tracker",
           "description": "Tracks Team Fortress 2 game files and turns them into JSON.",
           "demo": "https://bymykel.com/team-fortress-file-tracker/",
           "source": "https://github.com/ByMykel/team-fortress-file-tracker",
-          "image": null
+          "image": null,
+          "logo": "img/logos/team-fortress-file-tracker.svg",
+          "theme": "team-fortress-file-tracker"
         },
         {
           "name": "team-fortress-api",
           "description": "An unofficial JSON API for Team Fortress 2. Weapons, cosmetics, taunts, war paints, crates and pretty much every other item.",
           "demo": "https://bymykel.com/team-fortress-api/",
           "source": "https://github.com/ByMykel/team-fortress-api",
-          "image": null
+          "image": null,
+          "logo": "img/logos/team-fortress-api.svg",
+          "theme": "team-fortress-api"
         }
       ]
     },
     {
       "id": "experiments",
-      "tone": "dark",
+      "tone": "paper",
       "title": "Experiments",
       "description": "Small side projects, usually to try out something new.",
+      "layout": "list",
+      "thumbSize": "small",
+      "fullLastRow": true,
       "projects": [
         {
           "name": "spanish-cities",
           "description": "Every Spanish autonomous community, province and municipality in an npm package, plus a site to browse their flags and coats of arms.",
           "demo": "https://bymykel.com/spanish-cities/",
           "source": "https://github.com/ByMykel/spanish-cities",
-          "image": "img/spanish-cities.png"
+          "image": "img/spanish-cities.png",
+          "logo": "img/logos/spanish-cities.svg",
+          "theme": "spanish-cities"
         },
         {
           "name": "valve-keyvalues-parser",
           "description": "Convert Valve KeyValues (VDF) to JSON and back, and see how each JavaScript parser handles the same file side by side.",
           "demo": "https://bymykel.com/valve-keyvalues-parser/",
           "source": "https://github.com/ByMykel/valve-keyvalues-parser",
-          "image": "img/valve-keyvalues-parser.png"
+          "image": "img/valve-keyvalues-parser.png",
+          "logo": "img/logos/valve-keyvalues-parser.svg",
+          "theme": "valve-keyvalues-parser"
         }
       ]
     }

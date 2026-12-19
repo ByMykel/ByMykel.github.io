@@ -12,7 +12,7 @@
     --sans: 'Jost', system-ui, sans-serif;
     --mono: 'Fira Mono', ui-monospace, Consolas, monospace;
 
-    --frame: 1080px;
+    --frame: 1200px;
     --pad: 32px;
 
     --dash-h: repeating-linear-gradient(to right, var(--line) 0 2px, transparent 2px 4px);
@@ -65,15 +65,12 @@ img { max-width: 100%; display: block; }
     align-items: center;
     gap: 8px;
     height: 44px;
-    padding: 0 20px;
-    font-family: var(--mono);
-    font-size: 12px;
-    font-weight: 500;
-    text-transform: uppercase;
+    padding: 0 22px;
+    font-size: 16px;
     color: var(--paper);
     background-color: var(--ink);
     border: 1px solid var(--ink);
-    background-image: linear-gradient(rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.12));
+    background-image: linear-gradient(color-mix(in srgb, var(--paper) 14%, transparent), color-mix(in srgb, var(--paper) 14%, transparent));
     background-repeat: no-repeat;
     background-size: 0 100%;
     transition: background-size 120ms linear;
@@ -83,11 +80,16 @@ img { max-width: 100%; display: block; }
 
 .button-ghost {
     color: var(--ink);
-    background-color: transparent;
-    background-image: linear-gradient(var(--paper-2), var(--paper-2));
+    background-color: var(--mat);
+    background-image: linear-gradient(color-mix(in srgb, var(--ink) 8%, transparent), color-mix(in srgb, var(--ink) 8%, transparent));
+    border-color: transparent;
 }
 
 .arrow { width: 10px; height: 10px; flex-shrink: 0; }
+
+.button .arrow,
+.button .github,
+.button .icon { width: 15px; height: 15px; flex-shrink: 0; }
 
 .chip {
     display: inline-block;
@@ -116,7 +118,7 @@ img { max-width: 100%; display: block; }
     align-items: center;
     justify-content: space-between;
     height: 64px;
-    padding: 0 0 0 var(--pad);
+    padding: 0 var(--pad);
 }
 
 .logo {
@@ -131,8 +133,6 @@ img { max-width: 100%; display: block; }
     height: 100%;
     gap: 28px;
 }
-
-.nav .button { height: 100%; padding: 0 28px; }
 
 .nav-link:hover { color: var(--ink); }
 
@@ -166,11 +166,16 @@ img { max-width: 100%; display: block; }
     padding: 88px var(--pad) 48px;
 }
 
-.block-meta {
-    display: flex;
-    justify-content: space-between;
-    gap: 24px;
-    margin-bottom: 28px;
+.block-count {
+    position: relative;
+    top: 4px;
+    margin-left: 8px;
+    font-family: var(--mono);
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0;
+    vertical-align: top;
+    color: var(--ink-faint);
 }
 
 .block-title {
@@ -269,6 +274,121 @@ img { max-width: 100%; display: block; }
     background: var(--mat);
 }
 
+.card-showcase {
+    align-items: center;
+    padding-top: 56px;
+    padding-bottom: 56px;
+}
+
+.card-showcase:hover { background: transparent; }
+
+.card-showcase .card-links {
+    gap: 12px;
+    margin-top: 0;
+    padding-top: 32px;
+}
+
+.github { width: 14px; height: 14px; flex-shrink: 0; }
+
+.showcase {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    aspect-ratio: 1.3;
+    padding: 44px 40px 0;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Film grain over the gradient */
+.showcase::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.5;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Panel images are decoration, so they can't be dragged or selected */
+.showcase img {
+    -webkit-user-drag: none;
+    user-select: none;
+    pointer-events: none;
+}
+
+.showcase-logo {
+    width: 64px;
+    height: 64px;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.25));
+}
+
+.showcase-shot {
+    width: 100%;
+    margin-top: auto;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.theme-api { background: radial-gradient(60% 50% at 80% 15%, #e8893a 0, transparent 70%), radial-gradient(55% 60% at 10% 90%, #b8383b 0, transparent 70%), linear-gradient(160deg, #3a3633, #1d1c1b); }
+.theme-cratesmove { background: radial-gradient(60% 55% at 20% 10%, #22c55e 0, transparent 70%), radial-gradient(60% 60% at 90% 85%, #0f766e 0, transparent 70%), linear-gradient(160deg, #14532d, #0b2a1b); }
+.theme-counter-strike-items { background: radial-gradient(60% 55% at 85% 10%, #f5b342 0, transparent 70%), radial-gradient(70% 60% at 10% 80%, #e8642c 0, transparent 70%), linear-gradient(160deg, #f2d7a6, #d9713a); }
+.theme-spanish-cities { background: radial-gradient(60% 55% at 85% 12%, #ffc400 0, transparent 70%), radial-gradient(70% 60% at 10% 85%, #c60b1e 0, transparent 70%), linear-gradient(160deg, #e2563a, #8f1020); }
+.theme-valve-keyvalues-parser { background: radial-gradient(60% 55% at 15% 12%, #7c8cf8 0, transparent 70%), radial-gradient(65% 60% at 90% 85%, #1e3a8a 0, transparent 70%), linear-gradient(160deg, #3b4fc4, #141a3d); }
+
+.theme-counter-strike-image-tracker { background: radial-gradient(65% 60% at 80% 15%, #c6d96b 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #2f6b3a 0, transparent 70%), linear-gradient(160deg, #5b8c4a, #23402a); }
+.theme-counter-strike-file-tracker { background: radial-gradient(65% 60% at 20% 15%, #9cc3d9 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #2c4c6b 0, transparent 70%), linear-gradient(160deg, #5885a2, #22364a); }
+.theme-cs2-inventory-resolver { background: radial-gradient(65% 60% at 80% 15%, #f0a6c8 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #6d3fa0 0, transparent 70%), linear-gradient(160deg, #b0619a, #3b2460); }
+.theme-team-fortress-file-tracker { background: radial-gradient(65% 60% at 20% 15%, #e9d8b4 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #5885a2 0, transparent 70%), linear-gradient(160deg, #a8927a, #3f5d73); }
+.theme-team-fortress-api { background: radial-gradient(65% 60% at 80% 15%, #f0b27a 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #8a2a2c 0, transparent 70%), linear-gradient(160deg, #cf7336, #5e2424); }
+
+.card-row {
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.card-row:hover { background: transparent; }
+
+.showcase-thumb {
+    flex-shrink: 0;
+    justify-content: center;
+    width: 150px;
+    aspect-ratio: 1;
+    padding: 0;
+}
+
+/* Shows the top left corner of the screenshot */
+.showcase-peek {
+    flex-shrink: 0;
+    align-items: flex-start;
+    width: 150px;
+    aspect-ratio: 1;
+    padding: 18px 0 0 18px;
+}
+
+.showcase-peek .showcase-shot {
+    width: 300px;
+    max-width: none;
+    border-radius: 8px 0 0 0;
+}
+
+.cards-large .showcase-thumb,
+.cards-large .showcase-peek { width: 220px; }
+.cards-large .showcase-thumb .showcase-logo { width: 80px; height: 80px; }
+.cards-large .showcase-peek { padding: 24px 0 0 24px; }
+.cards-large .showcase-peek .showcase-shot { width: 400px; }
+
+.cards-full-last .card-row:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.cards-full-last .card-row:last-child:nth-child(odd)::after { display: none; }
+
+.card-row .card-name { margin-top: 0; font-size: 26px; }
+.card-row .card-links { padding-top: 24px; }
+
+.theme-team-fortress-items { background: radial-gradient(60% 55% at 15% 15%, #e9d8b4 0, transparent 70%), radial-gradient(65% 60% at 90% 80%, #b8383b 0, transparent 70%), linear-gradient(160deg, #cf7336, #8a3a25); }
+
 .link {
     display: inline-flex;
     align-items: center;
@@ -303,6 +423,20 @@ img { max-width: 100%; display: block; }
 
 .nav-link { padding: 5px 0; }
 
+.tone-paper {
+    --paper: #f8f5f1;
+    --paper-2: #f1ece5;
+    --mat: #e9e2d8;
+    background: var(--paper);
+}
+
+.tone-white {
+    --paper: #ffffff;
+    --paper-2: #f8f5f1;
+    --mat: #f1ece5;
+    background: var(--paper);
+}
+
 .tone-dark {
     --paper: #262524;
     --paper-2: #2e2d2b;
@@ -326,7 +460,7 @@ img { max-width: 100%; display: block; }
 }
 .block:last-child .frame { padding-bottom: 120px; }
 
-@media (max-width: 1144px) {
+@media (max-width: 1264px) {
     .frame { margin: 0 32px; }
 }
 
@@ -337,7 +471,6 @@ img { max-width: 100%; display: block; }
 
     .nav { gap: 18px; }
     .nav-link { display: none; }
-    .nav .button { padding: 0 20px; }
 
     .hero { padding: 72px var(--pad) 64px; }
 
@@ -352,6 +485,20 @@ img { max-width: 100%; display: block; }
 
     .card-media { grid-template-columns: 1fr; gap: 28px; }
     .card-image { padding: 16px; }
+
+    .card-showcase { padding-top: 32px; padding-bottom: 32px; }
+    .card-showcase .card-links { padding-top: 28px; }
+    .showcase { gap: 20px; padding: 32px 20px 0; }
+    .showcase-logo { width: 48px; height: 48px; }
+    .showcase-thumb { width: 96px; padding: 0; }
+    .showcase-thumb .showcase-logo { width: 44px; height: 44px; }
+    .showcase-peek { width: 96px; padding: 12px 0 0 12px; }
+    .showcase-peek .showcase-shot { width: 200px; }
+    .cards-large .showcase-thumb,
+    .cards-large .showcase-peek { width: 120px; }
+    .cards-large .showcase-thumb .showcase-logo { width: 48px; height: 48px; }
+    .cards-large .showcase-peek { padding: 14px 0 0 14px; }
+    .cards-large .showcase-peek .showcase-shot { width: 240px; }
 
     .block:last-child .frame { padding-bottom: 64px; }
 }
