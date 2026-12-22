@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g transform="translate(32 32) scale(1.16) translate(-32 -32)">
+    <path d="M32 7.5l22.5 11.25v26.5L32 56.5 9.5 45.25v-26.5z" fill="#ad7a1b"/>
+    <path d="M32 6l24 12-24 12L8 18z" fill="#e3ad2c"/>
+    <path d="M32 9.4l17.2 8.6L32 26.6 14.8 18z" fill="#b3262b"/>
+    <ellipse cx="32" cy="18" rx="3.8" ry="1.9" fill="#f2c14e"/>
+    <g transform="matrix(1 .5 0 1 8 18)">
+      <path d="M2 3h20v22H2z" fill="#3b2822"/>
+      <path d="M0 0h24v28H0zM3.5 5.5v18h17v-18z" fill="#dda52d"/>
+      <circle cx="12" cy="15" r="3.6" fill="none" stroke="#929a9e" stroke-width="2"/>
+      <path d="M10.2 9.6h3.6v3.2h-3.6z" fill="#6b7377"/>
+    </g>
+    <g transform="matrix(1 -.5 0 1 32 30)">
+      <path d="M2 3h20v22H2z" fill="#271a16"/>
+      <path d="M0 0h24v28H0zM3.5 5.5v18h17v-18z" fill="#ad7a1b"/>
+      <path d="M7 7h2.5l2.5 1.5L14.5 7H17v9.5L12 22l-5-5.5z" fill="#ffcb45"/>
+      <path d="M12 10.5a2.2 2.2 0 0 1 1.1 4.1l.8 4h-3.8l.8-4a2.2 2.2 0 0 1 1.1-4.1z" fill="#2c1a06"/>
+    </g>
+  </g>
+  <circle cx="49" cy="49" r="13" fill="#5885a2"/>
+  <g transform="translate(40 40) scale(.75)" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.75 9.776c.112-.017.227-.026.344-.026h15.812c.117 0 .232.009.344.026m-16.5 0a2.25 2.25 0 0 0-1.883 2.542l.857 6a2.25 2.25 0 0 0 2.227 1.932H19.05a2.25 2.25 0 0 0 2.227-1.932l.857-6a2.25 2.25 0 0 0-1.883-2.542m-16.5 0V6A2.25 2.25 0 0 1 6 3.75h3.879a1.5 1.5 0 0 1 1.06.44l2.122 2.12a1.5 1.5 0 0 0 1.06.44H18A2.25 2.25 0 0 1 20.25 9v.776"/>
+  </g>
+</svg>

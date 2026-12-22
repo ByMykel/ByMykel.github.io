@@ -343,6 +343,10 @@ img { max-width: 100%; display: block; }
 .theme-cs2-inventory-resolver { background: radial-gradient(65% 60% at 80% 15%, #f0a6c8 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #6d3fa0 0, transparent 70%), linear-gradient(160deg, #b0619a, #3b2460); }
 .theme-team-fortress-file-tracker { background: radial-gradient(65% 60% at 20% 15%, #e9d8b4 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #5885a2 0, transparent 70%), linear-gradient(160deg, #a8927a, #3f5d73); }
 .theme-team-fortress-api { background: radial-gradient(65% 60% at 80% 15%, #f0b27a 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #8a2a2c 0, transparent 70%), linear-gradient(160deg, #cf7336, #5e2424); }
+.theme-dota-items { background: radial-gradient(65% 60% at 80% 15%, #e0705a 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #5a1218 0, transparent 70%), linear-gradient(160deg, #a3262b, #3d0f14); }
+.theme-dota-api { background: radial-gradient(65% 60% at 20% 15%, #f2b25c 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #7a1f24 0, transparent 70%), linear-gradient(160deg, #c4622f, #4a1a1c); }
+.theme-dota-file-tracker { background: radial-gradient(65% 60% at 80% 15%, #8fb4c9 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #5a2a33 0, transparent 70%), linear-gradient(160deg, #4f6f86, #2b2230); }
+.theme-dota-image-tracker { background: radial-gradient(65% 60% at 20% 15%, #b9c46a 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #4a2a1e 0, transparent 70%), linear-gradient(160deg, #6b7f3f, #2b2a1a); }
 
 .card-row {
     gap: 24px;
@@ -472,6 +476,109 @@ img { max-width: 100%; display: block; }
 }
 .block:last-child .frame { padding-bottom: 120px; }
 
+.footer {
+    border-top: 1px solid transparent;
+    border-image: var(--rule) 1;
+}
+
+.footer-inner { display: flex; justify-content: flex-end; padding: 32px var(--pad); }
+
+.legal-label { margin-bottom: 20px; }
+
+.legal-intro {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px 32px;
+}
+
+.legal-date { color: var(--ink-soft); }
+
+.legal {
+    border-top: 1px solid transparent;
+    border-image: var(--rule) 1;
+}
+
+.legal-inner {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 48px;
+    padding: 64px var(--pad) 96px;
+}
+
+.legal-nav {
+    position: sticky;
+    top: 112px;
+    align-self: start;
+    display: grid;
+    gap: 4px;
+}
+
+.legal-nav a {
+    padding: 4px 0 4px 16px;
+    color: var(--ink-soft);
+    border-left: 1px solid transparent;
+    transition: color 150ms, border-color 150ms;
+}
+
+.legal-nav a:hover { color: var(--ink); }
+
+.legal-nav a[aria-current] {
+    color: var(--ink);
+    border-left-color: var(--ink);
+}
+
+.legal-section { max-width: 680px; }
+
+.legal-section + .legal-section {
+    margin-top: 48px;
+    padding-top: 48px;
+    border-top: 1px solid transparent;
+    border-image: var(--rule) 1;
+}
+
+.legal-section h2 {
+    margin-bottom: 16px;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.legal-section p,
+.legal-section li { color: var(--ink-soft); }
+
+.legal-section strong {
+    font-weight: 500;
+    color: var(--ink);
+}
+
+.legal-section :is(p, ul) + :is(p, ul) { margin-top: 12px; }
+
+.legal-section ul { padding-left: 20px; }
+
+.legal-section li + li { margin-top: 8px; }
+
+.legal-section a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+    .legal-inner { grid-template-columns: minmax(0, 1fr); }
+
+    .legal-nav { position: static; }
+
+    .legal-nav a,
+    .legal-nav a[aria-current] {
+        padding-left: 0;
+        color: var(--ink-soft);
+        border-left: 0;
+    }
+}
+
 @media (max-width: 1264px) {
     .frame { margin: 0 32px; }
 }
@@ -482,7 +589,7 @@ img { max-width: 100%; display: block; }
     .frame { margin: 0; border: 0; }
 
     .nav { gap: 18px; }
-    .nav-link { display: none; }
+    .nav-link[href^="#"] { display: none; }
 
     .hero { padding: 72px var(--pad) 64px; }
 

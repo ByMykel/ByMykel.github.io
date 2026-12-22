@@ -35,15 +35,6 @@
           "image": "img/counter-strike-items.png",
           "logo": "img/logos/counter-strike-items.svg",
           "theme": "counter-strike-items"
-        },
-        {
-          "name": "team-fortress-items",
-          "description": "Look up any TF2 weapon, cosmetic, taunt, war paint, crate and more.",
-          "demo": "https://bymykel.com/team-fortress-items/",
-          "source": "https://github.com/ByMykel/team-fortress-items",
-          "image": "img/team-fortress-items.png",
-          "logo": "img/logos/team-fortress-items.svg",
-          "theme": "team-fortress-items"
         }
       ]
     },
@@ -51,7 +42,7 @@
       "id": "tools",
       "tone": "white",
       "title": "Tools",
-      "description": "Tools and trackers for CS2 and TF2.",
+      "description": "Tools and trackers for CS2, TF2 and Dota 2.",
       "layout": "list",
       "thumbSize": "small",
       "fullLastRow": true,
@@ -84,6 +75,15 @@
           "theme": "cs2-inventory-resolver"
         },
         {
+          "name": "team-fortress-items",
+          "description": "Look up any TF2 weapon, cosmetic, taunt, war paint, crate and more.",
+          "demo": "https://bymykel.com/team-fortress-items/",
+          "source": "https://github.com/ByMykel/team-fortress-items",
+          "image": "img/team-fortress-items.png",
+          "logo": "img/logos/team-fortress-items.svg",
+          "theme": "team-fortress-items"
+        },
+        {
           "name": "team-fortress-file-tracker",
           "description": "Tracks Team Fortress 2 game files and turns them into JSON.",
           "demo": "https://bymykel.com/team-fortress-file-tracker/",
@@ -100,6 +100,42 @@
           "image": null,
           "logo": "img/logos/team-fortress-api.svg",
           "theme": "team-fortress-api"
+        },
+        {
+          "name": "dota-items",
+          "description": "Look up any Dota 2 hero, cosmetic, set, treasure, courier, ward, taunt and more.",
+          "demo": "https://bymykel.com/dota-items/",
+          "source": "https://github.com/ByMykel/dota-items",
+          "image": null,
+          "logo": "img/logos/dota-items.svg",
+          "theme": "dota-items"
+        },
+        {
+          "name": "dota-api",
+          "description": "An unofficial JSON API for Dota 2. Heroes, cosmetics, sets, treasures, couriers, wards and pretty much every other item.",
+          "demo": "https://bymykel.com/dota-api/",
+          "source": "https://github.com/ByMykel/dota-api",
+          "image": null,
+          "logo": "img/logos/dota-api.svg",
+          "theme": "dota-api"
+        },
+        {
+          "name": "dota-file-tracker",
+          "description": "Tracks Dota 2 game files and turns them into JSON.",
+          "demo": "https://bymykel.com/dota-file-tracker/",
+          "source": "https://github.com/ByMykel/dota-file-tracker",
+          "image": null,
+          "logo": "img/logos/dota-file-tracker.svg",
+          "theme": "dota-file-tracker"
+        },
+        {
+          "name": "dota-image-tracker",
+          "description": "Tracks Dota 2 item images as the game updates.",
+          "demo": "https://bymykel.com/dota-image-tracker/",
+          "source": "https://github.com/ByMykel/dota-image-tracker",
+          "image": null,
+          "logo": "img/logos/dota-image-tracker.svg",
+          "theme": "dota-image-tracker"
         }
       ]
     },

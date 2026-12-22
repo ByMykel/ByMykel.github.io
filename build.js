@@ -136,6 +136,13 @@ function generateProjects(sections) {
     }).join('\n');
 }
 
+const footer = `
+    <footer class="footer tone-dark">
+        <div class="frame footer-inner">
+            <a href="/privacy/" class="label nav-link">Privacy</a>
+        </div>
+    </footer>`;
+
 // HTML template
 const html = `<!DOCTYPE html>
 <html lang="en">
@@ -145,9 +152,7 @@ const html = `<!DOCTYPE html>
     <meta name="description" content="Web developer making Counter-Strike 2 tools like CSGO-API, cratesmove and counter-strike-items.">
     <title>ByMykel</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fonts/fonts.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body${data.pageTone ? ` class="tone-${data.pageTone}"` : ''}>
@@ -171,6 +176,7 @@ const html = `<!DOCTYPE html>
         </section>
 ${generateProjects(data.sections)}
     </main>
+${footer}
 
     <script src="js/main.js"></script>
 </body>
@@ -179,3 +185,150 @@ ${generateProjects(data.sections)}
 // Write output
 fs.writeFileSync('index.html', html);
 console.log('✓ Generated index.html');
+
+const external = (url, text) => `<a href="${url}" target="_blank" rel="noopener">${text}</a>`;
+const email = '<a href="mailto:hi@bymykel.com">hi@bymykel.com</a>';
+
+const privacyUpdated = '22 December 2026';
+const privacySections = [
+    {
+        id: 'responsible',
+        title: 'Data controller',
+        body: `
+                        <p>The data controller for these websites is ByMykel. For any question about privacy or your personal data, you can write to ${email}.</p>
+                        <p>This policy applies to bymykel.com and to the project websites that link to it. The cratesmove desktop app is covered in <a href="#cratesmove">its own section</a>.</p>`
+    },
+    {
+        id: 'data',
+        title: 'Personal data processed',
+        body: `
+                        <ul>
+                            <li><strong>Connection data:</strong> your IP address and basic technical information, such as the page requested, the date and time, and your browser and operating system. Your browser sends this information to every website you visit.</li>
+                            <li><strong>Contact data:</strong> your email address and the content of your message, only if you write to me.</li>
+                        </ul>
+                        <p>These websites have no user accounts, forms, advertising or analytics tools.</p>`
+    },
+    {
+        id: 'purpose',
+        title: 'Purposes and legal basis',
+        body: `
+                        <ul>
+                            <li><strong>Connection data</strong> is used to deliver the websites and to keep them secure and working.</li>
+                            <li><strong>Contact data</strong> is used to reply to your message.</li>
+                        </ul>
+                        <p>The legal basis is my legitimate interest in operating the websites and answering the messages I receive (Article 6(1)(f) of the GDPR).</p>`
+    },
+    {
+        id: 'recipients',
+        title: 'Recipients of the data',
+        body: `
+                        <p>Your personal data is not sold. Depending on the website you visit, the following providers receive connection data:</p>
+                        <ul>
+                            <li><strong>GitHub</strong> hosts the websites, and some of the data and images they display. It logs IP addresses for security purposes. I don't have access to those logs. ${external('https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement', 'Privacy policy')}</li>
+                            <li><strong>Cloudflare</strong> delivers and protects the websites. It provides me with traffic totals, and may show me details of blocked requests, including their IP address. ${external('https://www.cloudflare.com/privacypolicy/', 'Privacy policy')}</li>
+                            <li><strong>Valve</strong> provides the item images and videos shown on some of the websites. ${external('https://store.steampowered.com/privacy_agreement/', 'Privacy policy')}</li>
+                            <li><strong>Wikimedia</strong> provides the flags and coats of arms shown on spanish-cities. ${external('https://foundation.wikimedia.org/wiki/Policy:Privacy_policy', 'Privacy policy')}</li>
+                        </ul>
+                        <p>These providers may process data in the United States and in other countries outside the European Union. Their privacy policies describe the safeguards they apply.</p>
+                        <p>The websites also contain links to third-party sites, such as the Steam Market, which have their own privacy policies.</p>`
+    },
+    {
+        id: 'retention',
+        title: 'Data retention',
+        body: `
+                        <ul>
+                            <li><strong>Connection data:</strong> I don't keep a copy. Each provider sets its own retention periods, as described in its privacy policy.</li>
+                            <li><strong>Contact data:</strong> kept for as long as necessary to handle your message. You can request its deletion at any time.</li>
+                        </ul>`
+    },
+    {
+        id: 'cookies',
+        title: 'Cookies and local storage',
+        body: `
+                        <p>These websites don't use cookies.</p>
+                        <p>Some of them use your browser's local storage and session storage to remember your preferences, such as the theme or the selected language, to know if you have visited before, and to reload the page once if the website was updated while you had it open. This information stays on your device and is not used to track you. You can delete it at any time by clearing the site data in your browser.</p>`
+    },
+    {
+        id: 'cratesmove',
+        title: 'The cratesmove app',
+        body: `
+                        <p>The app runs on your computer, and I don't receive any data from it.</p>
+                        <ul>
+                            <li><strong>Steam password:</strong> sent only to Steam to sign you in. It is never saved.</li>
+                            <li><strong>Data saved on your computer:</strong> your Steam login and proxy settings, both encrypted, as well as your account list and app settings. Removing an account from the app deletes its saved login.</li>
+                            <li><strong>Connections:</strong> the app connects to Steam, to GitHub for updates, and to CSGOTrader or CSFloat for prices. These services receive your IP address.</li>
+                        </ul>`
+    },
+    {
+        id: 'rights',
+        title: 'Your rights',
+        body: `
+                        <p>Under the GDPR, you have the right to:</p>
+                        <ul>
+                            <li>access your personal data</li>
+                            <li>have it corrected or deleted</li>
+                            <li>restrict its processing</li>
+                            <li>object to its processing</li>
+                        </ul>
+                        <p>To exercise these rights, write to ${email}. You will receive a reply within one month. You also have the right to lodge a complaint with the data protection authority in your country.</p>`
+    },
+    {
+        id: 'changes',
+        title: 'Changes to this policy',
+        body: `
+                        <p>This policy may be updated if the websites or the services they use change. The date of the last update is shown at the top of the page.</p>`
+    }
+];
+
+const privacy = `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="What happens to your data when you visit bymykel.com and its projects.">
+    <title>Privacy policy · ByMykel</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/fonts/fonts.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="tone-white">
+    <header class="header">
+        <div class="frame header-inner">
+            <a href="/" class="logo">ByMykel</a>
+            <nav class="nav">
+                <a href="/" class="label nav-link">Back to home</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero frame">
+            <p class="label legal-label">Privacy policy</p>
+            <h1 class="hero-title">How your data is handled</h1>
+            <div class="legal-intro">
+                <p class="hero-bio">In short: no cookies, no analytics, no advertising. This policy explains what personal data is processed when you visit, and why.</p>
+                <p class="legal-date">Last updated: ${privacyUpdated}</p>
+            </div>
+        </section>
+
+        <div class="legal">
+            <div class="frame legal-inner">
+                <nav class="legal-nav" aria-label="On this page">
+                    ${privacySections.map(section => `<a href="#${section.id}">${section.title}</a>`).join('\n                    ')}
+                </nav>
+                <div class="legal-body">${privacySections.map((section, i) => `
+                    <section class="legal-section" id="${section.id}">
+                        <h2>${i + 1}. ${section.title}</h2>${section.body}
+                    </section>`).join('')}
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/legal.js"></script>
+</body>
+</html>`;
+
+fs.mkdirSync('privacy', { recursive: true });
+fs.writeFileSync('privacy/index.html', privacy);
+console.log('✓ Generated privacy/index.html');
