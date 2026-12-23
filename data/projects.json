@@ -165,6 +165,15 @@
           "image": "img/valve-keyvalues-parser.png",
           "logo": "img/logos/valve-keyvalues-parser.svg",
           "theme": "valve-keyvalues-parser"
+        },
+        {
+          "name": "littledocs",
+          "description": "A small docs generator without dependencies. Write Markdown and one config file, and get a static site. It makes the docs of most projects on this page.",
+          "demo": "https://bymykel.com/littledocs/",
+          "source": "https://github.com/ByMykel/littledocs",
+          "image": null,
+          "logo": "img/logos/littledocs.svg",
+          "theme": "littledocs"
         }
       ]
     }

@@ -337,6 +337,7 @@ img { max-width: 100%; display: block; }
 .theme-counter-strike-items { background: radial-gradient(60% 55% at 85% 10%, #f5b342 0, transparent 70%), radial-gradient(70% 60% at 10% 80%, #e8642c 0, transparent 70%), linear-gradient(160deg, #f2d7a6, #d9713a); }
 .theme-spanish-cities { background: radial-gradient(60% 55% at 85% 12%, #ffc400 0, transparent 70%), radial-gradient(70% 60% at 10% 85%, #c60b1e 0, transparent 70%), linear-gradient(160deg, #e2563a, #8f1020); }
 .theme-valve-keyvalues-parser { background: radial-gradient(60% 55% at 15% 12%, #7c8cf8 0, transparent 70%), radial-gradient(65% 60% at 90% 85%, #1e3a8a 0, transparent 70%), linear-gradient(160deg, #3b4fc4, #141a3d); }
+.theme-littledocs { background: radial-gradient(60% 55% at 85% 12%, #854d0e 0, transparent 70%), radial-gradient(65% 60% at 10% 85%, #3f3f46 0, transparent 70%), linear-gradient(160deg, #3f3a2e, #18181b); }
 
 .theme-counter-strike-image-tracker { background: radial-gradient(65% 60% at 80% 15%, #c6d96b 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #2f6b3a 0, transparent 70%), linear-gradient(160deg, #5b8c4a, #23402a); }
 .theme-counter-strike-file-tracker { background: radial-gradient(65% 60% at 20% 15%, #9cc3d9 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #2c4c6b 0, transparent 70%), linear-gradient(160deg, #5885a2, #22364a); }
