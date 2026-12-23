@@ -471,10 +471,12 @@ img { max-width: 100%; display: block; }
 
 .tone-dark ::selection { background: var(--ink); color: var(--paper); }
 
+.block.tone-white .cards,
 .block:last-child .cards {
     border-bottom: 1px solid transparent;
     border-image: var(--rule) 1;
 }
+.block.tone-white .frame { padding-bottom: 88px; }
 .block:last-child .frame { padding-bottom: 120px; }
 
 .footer {
@@ -620,6 +622,7 @@ img { max-width: 100%; display: block; }
     .cards-large .showcase-peek { padding: 14px 0 0 14px; }
     .cards-large .showcase-peek .showcase-shot { width: 240px; }
 
+    .block.tone-white .frame { padding-bottom: 56px; }
     .block:last-child .frame { padding-bottom: 64px; }
 }
 
