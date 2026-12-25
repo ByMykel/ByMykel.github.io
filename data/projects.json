@@ -39,31 +39,127 @@
       ]
     },
     {
-      "id": "tools",
+      "id": "games",
       "tone": "white",
-      "title": "Tools",
-      "description": "Tools and trackers for CS2, TF2 and Dota 2.",
+      "title": "Games",
+      "description": "Tools and trackers for three Valve games.",
+      "layout": "groups",
+      "groups": [
+        {
+          "title": "Counter-Strike 2",
+          "projects": [
+            {
+              "name": "counter-strike-file-tracker",
+              "description": "Tracks Counter-Strike 2 game files and turns them into JSON.",
+              "demo": "https://bymykel.com/counter-strike-file-tracker/",
+              "source": "https://github.com/ByMykel/counter-strike-file-tracker",
+              "image": null,
+              "logo": "img/logos/counter-strike-file-tracker.svg",
+              "theme": "counter-strike-file-tracker"
+            },
+            {
+              "name": "counter-strike-image-tracker",
+              "description": "Tracks Counter-Strike 2 item images as the game updates.",
+              "demo": "https://bymykel.com/counter-strike-image-tracker/",
+              "source": "https://github.com/ByMykel/counter-strike-image-tracker",
+              "image": null,
+              "logo": "img/logos/counter-strike-image-tracker.svg",
+              "theme": "counter-strike-image-tracker"
+            }
+          ]
+        },
+        {
+          "title": "Team Fortress 2",
+          "projects": [
+            {
+              "name": "team-fortress-items",
+              "description": "Look up any TF2 weapon, cosmetic, taunt, war paint, crate and more.",
+              "demo": "https://bymykel.com/team-fortress-items/",
+              "source": "https://github.com/ByMykel/team-fortress-items",
+              "image": "img/team-fortress-items.png",
+              "logo": "img/logos/team-fortress-items.svg",
+              "theme": "team-fortress-items"
+            },
+            {
+              "name": "team-fortress-api",
+              "description": "An unofficial JSON API for Team Fortress 2. Weapons, cosmetics, taunts, war paints, crates and pretty much every other item.",
+              "demo": "https://bymykel.com/team-fortress-api/",
+              "source": "https://github.com/ByMykel/team-fortress-api",
+              "image": null,
+              "logo": "img/logos/team-fortress-api.svg",
+              "theme": "team-fortress-api"
+            },
+            {
+              "name": "team-fortress-file-tracker",
+              "description": "Tracks Team Fortress 2 game files and turns them into JSON.",
+              "demo": "https://bymykel.com/team-fortress-file-tracker/",
+              "source": "https://github.com/ByMykel/team-fortress-file-tracker",
+              "image": null,
+              "logo": "img/logos/team-fortress-file-tracker.svg",
+              "theme": "team-fortress-file-tracker"
+            }
+          ]
+        },
+        {
+          "title": "Dota 2",
+          "projects": [
+            {
+              "name": "dota-items",
+              "description": "Look up any Dota 2 hero, cosmetic, set, treasure, courier, ward, taunt and more.",
+              "demo": "https://bymykel.com/dota-items/",
+              "source": "https://github.com/ByMykel/dota-items",
+              "image": null,
+              "logo": "img/logos/dota-items.svg",
+              "theme": "dota-items"
+            },
+            {
+              "name": "dota-api",
+              "description": "An unofficial JSON API for Dota 2. Heroes, cosmetics, sets, treasures, couriers, wards and pretty much every other item.",
+              "demo": "https://bymykel.com/dota-api/",
+              "source": "https://github.com/ByMykel/dota-api",
+              "image": null,
+              "logo": "img/logos/dota-api.svg",
+              "theme": "dota-api"
+            },
+            {
+              "name": "dota-file-tracker",
+              "description": "Tracks Dota 2 game files and turns them into JSON.",
+              "demo": "https://bymykel.com/dota-file-tracker/",
+              "source": "https://github.com/ByMykel/dota-file-tracker",
+              "image": null,
+              "logo": "img/logos/dota-file-tracker.svg",
+              "theme": "dota-file-tracker"
+            },
+            {
+              "name": "dota-image-tracker",
+              "description": "Tracks Dota 2 item images as the game updates.",
+              "demo": "https://bymykel.com/dota-image-tracker/",
+              "source": "https://github.com/ByMykel/dota-image-tracker",
+              "image": null,
+              "logo": "img/logos/dota-image-tracker.svg",
+              "theme": "dota-image-tracker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libraries",
+      "tone": "paper",
+      "title": "Libraries and tools",
+      "description": "Made for my own projects, but anyone can use them.",
       "layout": "list",
       "thumbSize": "small",
       "fullLastRow": true,
       "projects": [
         {
-          "name": "counter-strike-image-tracker",
-          "description": "Tracks Counter-Strike 2 item images as the game updates.",
-          "demo": "https://bymykel.com/counter-strike-image-tracker/",
-          "source": "https://github.com/ByMykel/counter-strike-image-tracker",
+          "name": "steam-game-files",
+          "description": "An npm package without dependencies that downloads files and images of CS2, TF2 and Dota 2 from Steam. The file and image trackers use it.",
+          "demo": "https://bymykel.com/steam-game-files/",
+          "source": "https://github.com/ByMykel/steam-game-files",
           "image": null,
-          "logo": "img/logos/counter-strike-image-tracker.svg",
-          "theme": "counter-strike-image-tracker"
-        },
-        {
-          "name": "counter-strike-file-tracker",
-          "description": "Tracks Counter-Strike 2 game files and turns them into JSON.",
-          "demo": "https://bymykel.com/counter-strike-file-tracker/",
-          "source": "https://github.com/ByMykel/counter-strike-file-tracker",
-          "image": null,
-          "logo": "img/logos/counter-strike-file-tracker.svg",
-          "theme": "counter-strike-file-tracker"
+          "logo": "img/logos/steam-game-files.svg",
+          "theme": "steam-game-files"
         },
         {
           "name": "cs2-inventory-resolver",
@@ -75,96 +171,13 @@
           "theme": "cs2-inventory-resolver"
         },
         {
-          "name": "team-fortress-items",
-          "description": "Look up any TF2 weapon, cosmetic, taunt, war paint, crate and more.",
-          "demo": "https://bymykel.com/team-fortress-items/",
-          "source": "https://github.com/ByMykel/team-fortress-items",
-          "image": "img/team-fortress-items.png",
-          "logo": "img/logos/team-fortress-items.svg",
-          "theme": "team-fortress-items"
-        },
-        {
-          "name": "team-fortress-file-tracker",
-          "description": "Tracks Team Fortress 2 game files and turns them into JSON.",
-          "demo": "https://bymykel.com/team-fortress-file-tracker/",
-          "source": "https://github.com/ByMykel/team-fortress-file-tracker",
+          "name": "littledocs",
+          "description": "A small docs generator without dependencies. Write Markdown and one config file, and get a static site. It makes the docs of most projects on this page.",
+          "demo": "https://bymykel.com/littledocs/",
+          "source": "https://github.com/ByMykel/littledocs",
           "image": null,
-          "logo": "img/logos/team-fortress-file-tracker.svg",
-          "theme": "team-fortress-file-tracker"
-        },
-        {
-          "name": "team-fortress-api",
-          "description": "An unofficial JSON API for Team Fortress 2. Weapons, cosmetics, taunts, war paints, crates and pretty much every other item.",
-          "demo": "https://bymykel.com/team-fortress-api/",
-          "source": "https://github.com/ByMykel/team-fortress-api",
-          "image": null,
-          "logo": "img/logos/team-fortress-api.svg",
-          "theme": "team-fortress-api"
-        },
-        {
-          "name": "dota-items",
-          "description": "Look up any Dota 2 hero, cosmetic, set, treasure, courier, ward, taunt and more.",
-          "demo": "https://bymykel.com/dota-items/",
-          "source": "https://github.com/ByMykel/dota-items",
-          "image": null,
-          "logo": "img/logos/dota-items.svg",
-          "theme": "dota-items"
-        },
-        {
-          "name": "dota-api",
-          "description": "An unofficial JSON API for Dota 2. Heroes, cosmetics, sets, treasures, couriers, wards and pretty much every other item.",
-          "demo": "https://bymykel.com/dota-api/",
-          "source": "https://github.com/ByMykel/dota-api",
-          "image": null,
-          "logo": "img/logos/dota-api.svg",
-          "theme": "dota-api"
-        },
-        {
-          "name": "dota-file-tracker",
-          "description": "Tracks Dota 2 game files and turns them into JSON.",
-          "demo": "https://bymykel.com/dota-file-tracker/",
-          "source": "https://github.com/ByMykel/dota-file-tracker",
-          "image": null,
-          "logo": "img/logos/dota-file-tracker.svg",
-          "theme": "dota-file-tracker"
-        },
-        {
-          "name": "dota-image-tracker",
-          "description": "Tracks Dota 2 item images as the game updates.",
-          "demo": "https://bymykel.com/dota-image-tracker/",
-          "source": "https://github.com/ByMykel/dota-image-tracker",
-          "image": null,
-          "logo": "img/logos/dota-image-tracker.svg",
-          "theme": "dota-image-tracker"
-        },
-        {
-          "name": "steam-game-files",
-          "description": "An npm package without dependencies that downloads files and images of CS2, TF2 and Dota 2 from Steam. The file and image trackers use it.",
-          "demo": "https://bymykel.com/steam-game-files/",
-          "source": "https://github.com/ByMykel/steam-game-files",
-          "image": null,
-          "logo": "img/logos/steam-game-files.svg",
-          "theme": "steam-game-files"
-        }
-      ]
-    },
-    {
-      "id": "experiments",
-      "tone": "paper",
-      "title": "Experiments",
-      "description": "Small side projects, usually to try out something new.",
-      "layout": "list",
-      "thumbSize": "small",
-      "fullLastRow": true,
-      "projects": [
-        {
-          "name": "spanish-cities",
-          "description": "Every Spanish autonomous community, province and municipality in an npm package, plus a site to browse their flags and coats of arms.",
-          "demo": "https://bymykel.com/spanish-cities/",
-          "source": "https://github.com/ByMykel/spanish-cities",
-          "image": "img/spanish-cities.png",
-          "logo": "img/logos/spanish-cities.svg",
-          "theme": "spanish-cities"
+          "logo": "img/logos/littledocs.svg",
+          "theme": "littledocs"
         },
         {
           "name": "valve-keyvalues-parser",
@@ -174,15 +187,6 @@
           "image": "img/valve-keyvalues-parser.png",
           "logo": "img/logos/valve-keyvalues-parser.svg",
           "theme": "valve-keyvalues-parser"
-        },
-        {
-          "name": "littledocs",
-          "description": "A small docs generator without dependencies. Write Markdown and one config file, and get a static site. It makes the docs of most projects on this page.",
-          "demo": "https://bymykel.com/littledocs/",
-          "source": "https://github.com/ByMykel/littledocs",
-          "image": null,
-          "logo": "img/logos/littledocs.svg",
-          "theme": "littledocs"
         }
       ]
     }

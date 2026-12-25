@@ -335,7 +335,6 @@ img { max-width: 100%; display: block; }
 .theme-api { background: radial-gradient(60% 50% at 80% 15%, #e8893a 0, transparent 70%), radial-gradient(55% 60% at 10% 90%, #b8383b 0, transparent 70%), linear-gradient(160deg, #3a3633, #1d1c1b); }
 .theme-cratesmove { background: radial-gradient(60% 55% at 20% 10%, #22c55e 0, transparent 70%), radial-gradient(60% 60% at 90% 85%, #0f766e 0, transparent 70%), linear-gradient(160deg, #14532d, #0b2a1b); }
 .theme-counter-strike-items { background: radial-gradient(60% 55% at 85% 10%, #f5b342 0, transparent 70%), radial-gradient(70% 60% at 10% 80%, #e8642c 0, transparent 70%), linear-gradient(160deg, #f2d7a6, #d9713a); }
-.theme-spanish-cities { background: radial-gradient(60% 55% at 85% 12%, #ffc400 0, transparent 70%), radial-gradient(70% 60% at 10% 85%, #c60b1e 0, transparent 70%), linear-gradient(160deg, #e2563a, #8f1020); }
 .theme-valve-keyvalues-parser { background: radial-gradient(60% 55% at 15% 12%, #7c8cf8 0, transparent 70%), radial-gradient(65% 60% at 90% 85%, #1e3a8a 0, transparent 70%), linear-gradient(160deg, #3b4fc4, #141a3d); }
 .theme-littledocs { background: radial-gradient(60% 55% at 85% 12%, #854d0e 0, transparent 70%), radial-gradient(65% 60% at 10% 85%, #3f3f46 0, transparent 70%), linear-gradient(160deg, #3f3a2e, #18181b); }
 
@@ -407,6 +406,37 @@ img { max-width: 100%; display: block; }
 
 .card-row .card-name { margin-top: 0; font-size: 26px; }
 .card-row .card-links { padding-top: 24px; }
+
+.group {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr 2fr;
+    border-top: 1px solid transparent;
+    border-image: var(--rule) 1;
+}
+
+/* Stays under the header while its projects scroll */
+.group-side {
+    position: sticky;
+    top: 65px;
+    align-self: start;
+    padding: 28px var(--pad);
+}
+.group-side .card-name { margin-top: 0; }
+.group-count { margin-top: 12px; color: var(--ink-faint); }
+
+.group-projects {
+    border-left: 1px solid transparent;
+    border-image: var(--rule) 1;
+}
+
+.group .card-row { padding: 28px var(--pad); }
+.group .card-row:first-child { border-top: 0; }
+.group .card-row .card-name { font-size: 20px; }
+.group .card-row .card-desc { margin-top: 6px; }
+.group .card-row .card-links { padding-top: 14px; }
+.group .showcase-thumb { width: 104px; }
+.group .showcase-logo { width: 48px; height: 48px; }
 
 .theme-team-fortress-items { background: radial-gradient(60% 55% at 15% 15%, #e9d8b4 0, transparent 70%), radial-gradient(65% 60% at 90% 80%, #b8383b 0, transparent 70%), linear-gradient(160deg, #cf7336, #8a3a25); }
 
@@ -625,6 +655,11 @@ img { max-width: 100%; display: block; }
     .card-media { grid-template-columns: 1fr; gap: 28px; }
     .cards-full-last .card-grid:last-child:nth-child(odd) { grid-template-columns: minmax(0, 1fr); gap: 28px; }
     .card-image { padding: 16px; }
+
+    .group { grid-template-columns: minmax(0, 1fr); }
+    .group-side { position: static; padding: 32px var(--pad) 24px; }
+    .group-projects { border-top: 1px solid transparent; border-left: 0; }
+    .group .showcase-thumb { width: 96px; }
 
     .card-showcase { padding-top: 32px; padding-bottom: 32px; }
     .card-showcase .card-links { padding-top: 28px; }

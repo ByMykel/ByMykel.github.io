@@ -50,7 +50,7 @@ function generateShowcase(project) {
 
 // Half-width card with a coloured square next to the text. The square shows the logo,
 // or a corner of the screenshot when the project sets "thumb": "screenshot" or has no logo.
-function generateRow(project, left) {
+function generateRow(project, left, heading = 'h3') {
     const screenshot = project.thumb === 'screenshot' || !project.logo;
     const thumb = screenshot
         ? `<figure class="showcase showcase-peek theme-${project.theme}">
@@ -63,7 +63,7 @@ function generateRow(project, left) {
                     <article class="card card-half card-row${left ? ' card-left' : ''}">
                         ${thumb}
                         <div class="card-text">
-                            <h3 class="card-name">${project.name}</h3>
+                            <${heading} class="card-name">${project.name}</${heading}>
                             <p class="card-desc">${project.description}</p>
                             <div class="card-links">
                                 ${project.demo ? `<a href="${project.demo}" class="link" target="_blank" rel="noopener">Visit site ${arrow}</a>` : ''}
@@ -90,6 +90,20 @@ function generateGridCard(project, left) {
                             </div>
                         </div>
                     </article>`;
+}
+
+// Name of the group on the left and its projects on the right
+function generateGroup(group) {
+    const count = group.projects.length;
+    return `
+                    <div class="group">
+                        <div class="group-side">
+                            <h3 class="card-name">${group.title}</h3>
+                            <p class="label group-count">${count} project${count === 1 ? '' : 's'}</p>
+                        </div>
+                        <div class="group-projects">${group.projects.map(p => generateRow(p, false, 'h4')).join('')}
+                        </div>
+                    </div>`;
 }
 
 function generateCard(project, n) {
@@ -122,13 +136,15 @@ function generateCard(project, n) {
  *   tone         "dark", "paper" or "white". Leave it out to use the page background.
  *   layout       "showcase" for big cards with a coloured panel, "list" for half-width cards
  *                with a coloured square, "grid" for two cards per row with the panel on top,
- *                or leave it out for the plain cards.
+ *                "groups" for projects in named groups, or leave it out for the plain cards.
+ *   groups       groups only: list of { title, projects }, instead of projects.
  *   thumbSize    list only: "small" (default) or "large" squares.
  *   fullLastRow  list and grid: true to stretch a last card that is alone to the full row.
  * Project options: logo, theme (colour of the panel) and thumb ("logo" or "screenshot", list only).
  */
 function sectionCards(section) {
     if (section.layout === 'showcase') return section.projects.map(generateShowcase).join('');
+    if (section.layout === 'groups') return section.groups.map(generateGroup).join('');
     if (section.layout === 'grid') return section.projects.map((p, j) => generateGridCard(p, j % 2 === 0)).join('');
     if (section.layout === 'list') return section.projects.map((p, j) => generateRow(p, j % 2 === 0)).join('');
     return layoutCards(section.projects).map((p, j) => generateCard(p, j + 1)).join('');
@@ -142,7 +158,7 @@ function cardsClass(section) {
 
 function generateProjects(sections) {
     return sections.map(section => {
-        const count = section.projects.length;
+        const count = (section.groups ? section.groups.flatMap(group => group.projects) : section.projects).length;
         return `
             <section class="block${section.tone ? ` tone-${section.tone}` : ''}" id="${section.id}">
               <div class="frame">
@@ -189,7 +205,7 @@ const html = `<!DOCTYPE html>
     <main>
         <section class="hero frame">
             <h1 class="hero-title">Building things for the web</h1>
-            <p class="hero-bio">I'm a web developer and I mostly make tools for Counter-Strike&nbsp;2. Some are useful, some are just for fun.</p>
+            <p class="hero-bio">I'm a web developer and I mostly make tools for Valve games. Some are useful, some are just for fun.</p>
             <div class="hero-actions">
                 <a href="mailto:hi@bymykel.com" class="button">${mail} hi@bymykel.com</a>
                 <a href="https://github.com/ByMykel" class="button button-ghost" target="_blank" rel="noopener">${github} GitHub</a>
