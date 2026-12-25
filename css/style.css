@@ -348,6 +348,7 @@ img { max-width: 100%; display: block; }
 .theme-dota-api { background: radial-gradient(65% 60% at 20% 15%, #f2b25c 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #7a1f24 0, transparent 70%), linear-gradient(160deg, #c4622f, #4a1a1c); }
 .theme-dota-file-tracker { background: radial-gradient(65% 60% at 80% 15%, #8fb4c9 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #5a2a33 0, transparent 70%), linear-gradient(160deg, #4f6f86, #2b2230); }
 .theme-dota-image-tracker { background: radial-gradient(65% 60% at 20% 15%, #b9c46a 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #4a2a1e 0, transparent 70%), linear-gradient(160deg, #6b7f3f, #2b2a1a); }
+.theme-steam-game-files { background: radial-gradient(65% 60% at 80% 15%, #7ff0d8 0, transparent 70%), radial-gradient(70% 65% at 15% 85%, #0b5563 0, transparent 70%), linear-gradient(160deg, #1fa79a, #0a3440); }
 
 .card-row {
     gap: 24px;

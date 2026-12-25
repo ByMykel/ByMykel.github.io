@@ -136,6 +136,15 @@
           "image": null,
           "logo": "img/logos/dota-image-tracker.svg",
           "theme": "dota-image-tracker"
+        },
+        {
+          "name": "steam-game-files",
+          "description": "An npm package without dependencies that downloads files and images of CS2, TF2 and Dota 2 from Steam. The file and image trackers use it.",
+          "demo": "https://bymykel.com/steam-game-files/",
+          "source": "https://github.com/ByMykel/steam-game-files",
+          "image": null,
+          "logo": "img/logos/steam-game-files.svg",
+          "theme": "steam-game-files"
         }
       ]
     },
