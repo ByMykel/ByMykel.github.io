@@ -10,7 +10,7 @@
       "layout": "showcase",
       "projects": [
         {
-          "name": "CSGO-API",
+          "name": "CSGO API",
           "description": "An unofficial JSON API for Counter-Strike 2. Skins, cases, stickers, agents, music kits and pretty much every other item, in multiple languages.",
           "demo": "https://bymykel.com/CSGO-API/",
           "source": "https://github.com/ByMykel/CSGO-API",
@@ -28,7 +28,7 @@
           "theme": "cratesmove"
         },
         {
-          "name": "counter-strike-items",
+          "name": "Counter-Strike Items",
           "description": "Look up any CS2 skin, knife, glove, case, sticker, music kit and more.",
           "demo": "https://bymykel.com/counter-strike-items/",
           "source": "https://github.com/ByMykel/counter-strike-items",
@@ -49,7 +49,7 @@
           "title": "Counter-Strike 2",
           "projects": [
             {
-              "name": "counter-strike-file-tracker",
+              "name": "File Tracker",
               "description": "Tracks Counter-Strike 2 game files and turns them into JSON.",
               "demo": "https://bymykel.com/counter-strike-file-tracker/",
               "source": "https://github.com/ByMykel/counter-strike-file-tracker",
@@ -58,7 +58,7 @@
               "theme": "counter-strike-file-tracker"
             },
             {
-              "name": "counter-strike-image-tracker",
+              "name": "Image Tracker",
               "description": "Tracks Counter-Strike 2 item images as the game updates.",
               "demo": "https://bymykel.com/counter-strike-image-tracker/",
               "source": "https://github.com/ByMykel/counter-strike-image-tracker",
@@ -72,7 +72,7 @@
           "title": "Team Fortress 2",
           "projects": [
             {
-              "name": "team-fortress-items",
+              "name": "Items",
               "description": "Look up any TF2 weapon, cosmetic, taunt, war paint, crate and more.",
               "demo": "https://bymykel.com/team-fortress-items/",
               "source": "https://github.com/ByMykel/team-fortress-items",
@@ -81,7 +81,7 @@
               "theme": "team-fortress-items"
             },
             {
-              "name": "team-fortress-api",
+              "name": "API",
               "description": "An unofficial JSON API for Team Fortress 2. Weapons, cosmetics, taunts, war paints, crates and pretty much every other item.",
               "demo": "https://bymykel.com/team-fortress-api/",
               "source": "https://github.com/ByMykel/team-fortress-api",
@@ -90,7 +90,7 @@
               "theme": "team-fortress-api"
             },
             {
-              "name": "team-fortress-file-tracker",
+              "name": "File Tracker",
               "description": "Tracks Team Fortress 2 game files and turns them into JSON.",
               "demo": "https://bymykel.com/team-fortress-file-tracker/",
               "source": "https://github.com/ByMykel/team-fortress-file-tracker",
@@ -104,7 +104,7 @@
           "title": "Dota 2",
           "projects": [
             {
-              "name": "dota-items",
+              "name": "Items",
               "description": "Look up any Dota 2 hero, cosmetic, set, treasure, courier, ward, taunt and more.",
               "demo": "https://bymykel.com/dota-items/",
               "source": "https://github.com/ByMykel/dota-items",
@@ -113,7 +113,7 @@
               "theme": "dota-items"
             },
             {
-              "name": "dota-api",
+              "name": "API",
               "description": "An unofficial JSON API for Dota 2. Heroes, cosmetics, sets, treasures, couriers, wards and pretty much every other item.",
               "demo": "https://bymykel.com/dota-api/",
               "source": "https://github.com/ByMykel/dota-api",
@@ -122,7 +122,7 @@
               "theme": "dota-api"
             },
             {
-              "name": "dota-file-tracker",
+              "name": "File Tracker",
               "description": "Tracks Dota 2 game files and turns them into JSON.",
               "demo": "https://bymykel.com/dota-file-tracker/",
               "source": "https://github.com/ByMykel/dota-file-tracker",
@@ -131,7 +131,7 @@
               "theme": "dota-file-tracker"
             },
             {
-              "name": "dota-image-tracker",
+              "name": "Image Tracker",
               "description": "Tracks Dota 2 item images as the game updates.",
               "demo": "https://bymykel.com/dota-image-tracker/",
               "source": "https://github.com/ByMykel/dota-image-tracker",
@@ -180,7 +180,7 @@
           "theme": "littledocs"
         },
         {
-          "name": "valve-keyvalues-parser",
+          "name": "Valve KeyValues Parser",
           "description": "Convert Valve KeyValues (VDF) to JSON and back, and see how each JavaScript parser handles the same file side by side.",
           "demo": "https://bymykel.com/valve-keyvalues-parser/",
           "source": "https://github.com/ByMykel/valve-keyvalues-parser",
