@@ -350,6 +350,22 @@ img { max-width: 100%; display: block; }
 .theme-dota-image-tracker { background: radial-gradient(65% 60% at 20% 15%, #b9c46a 0, transparent 70%), radial-gradient(70% 65% at 85% 85%, #4a2a1e 0, transparent 70%), linear-gradient(160deg, #6b7f3f, #2b2a1a); }
 .theme-steam-game-files { background: radial-gradient(65% 60% at 50% 0%, #bcc4cc 0, transparent 70%), radial-gradient(70% 65% at 50% 110%, #78818b 0, transparent 70%), linear-gradient(160deg, #6b737d, #3a4048); }
 
+.card-grid { flex-direction: column; gap: 28px; }
+.card-grid:hover { background: transparent; }
+.card-grid .showcase { width: 100%; aspect-ratio: 1.45; gap: 22px; padding: 32px 32px 0; }
+.card-grid .showcase-logo { width: 52px; height: 52px; }
+.card-grid .card-name { margin-top: 0; font-size: 26px; }
+.card-grid .card-links { padding-top: 24px; }
+
+.cards-full-last .card-grid:last-child:nth-child(odd) {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: calc(var(--pad) * 2);
+}
+.cards-full-last .card-grid:last-child:nth-child(odd)::after { display: none; }
+
 .card-row {
     gap: 24px;
     align-items: flex-start;
@@ -607,6 +623,7 @@ img { max-width: 100%; display: block; }
     .card-links { padding-top: 28px; }
 
     .card-media { grid-template-columns: 1fr; gap: 28px; }
+    .cards-full-last .card-grid:last-child:nth-child(odd) { grid-template-columns: minmax(0, 1fr); gap: 28px; }
     .card-image { padding: 16px; }
 
     .card-showcase { padding-top: 32px; padding-bottom: 32px; }

@@ -73,6 +73,25 @@ function generateRow(project, left) {
                     </article>`;
 }
 
+// Half-width card with the panel of the showcase on top and the text below
+function generateGridCard(project, left) {
+    return `
+                    <article class="card card-half card-grid${left ? ' card-left' : ''}">
+                        <figure class="showcase theme-${project.theme}">
+                            ${project.logo ? `<img class="showcase-logo" draggable="false" src="${project.logo}" alt="">` : ''}
+                            <img class="showcase-shot" draggable="false" src="${project.image}" alt="${project.name} preview" loading="lazy">
+                        </figure>
+                        <div class="card-text">
+                            <h3 class="card-name">${project.name}</h3>
+                            <p class="card-desc">${project.description}</p>
+                            <div class="card-links">
+                                ${project.demo ? `<a href="${project.demo}" class="link" target="_blank" rel="noopener">Visit site ${arrow}</a>` : ''}
+                                ${project.source ? `<a href="${project.source}" class="link" target="_blank" rel="noopener">Source ${arrow}</a>` : ''}
+                            </div>
+                        </div>
+                    </article>`;
+}
+
 function generateCard(project, n) {
     const cls = ['card', `card-${project.kind}`, project.left ? 'card-left' : ''].filter(Boolean).join(' ');
     return `
@@ -102,13 +121,15 @@ function generateCard(project, n) {
  * Section options:
  *   tone         "dark", "paper" or "white". Leave it out to use the page background.
  *   layout       "showcase" for big cards with a coloured panel, "list" for half-width cards
- *                with a coloured square, or leave it out for the plain cards.
+ *                with a coloured square, "grid" for two cards per row with the panel on top,
+ *                or leave it out for the plain cards.
  *   thumbSize    list only: "small" (default) or "large" squares.
- *   fullLastRow  list only: true to stretch a last card that is alone to the full row.
+ *   fullLastRow  list and grid: true to stretch a last card that is alone to the full row.
  * Project options: logo, theme (colour of the panel) and thumb ("logo" or "screenshot", list only).
  */
 function sectionCards(section) {
     if (section.layout === 'showcase') return section.projects.map(generateShowcase).join('');
+    if (section.layout === 'grid') return section.projects.map((p, j) => generateGridCard(p, j % 2 === 0)).join('');
     if (section.layout === 'list') return section.projects.map((p, j) => generateRow(p, j % 2 === 0)).join('');
     return layoutCards(section.projects).map((p, j) => generateCard(p, j + 1)).join('');
 }
